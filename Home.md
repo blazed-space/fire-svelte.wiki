@@ -4,7 +4,6 @@ Here, you can find tutorials, guides, and learning resources to make the most ou
 
 Fire for Svelte features:
 - [TailwindCSS](https://tailwindcss.com/)
-- Custom 404 Error Page (Unknown Component)
 - Routing, SPA, Advanced HTML monolith boilerplate
 - Fully functioning mobile burger menu
 
